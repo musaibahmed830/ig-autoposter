@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:54:27.542911Z",
+  "updated": "2026-12-07T21:34:45.164765Z",
   "account": {
     "username": "technova.solutions",
     "followers": 6,
@@ -635,13 +635,13 @@
         "shares": 0
       },
       "reel": {
-        "views": 6,
-        "reach": 5,
+        "views": 7,
+        "reach": 6,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 1041
+        "ig_reels_avg_watch_time": 1070
       }
     },
     {
@@ -650,20 +650,20 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 2,
+        "reach": 3,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0
       },
       "reel": {
-        "views": 2,
-        "reach": 1,
+        "views": 4,
+        "reach": 2,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 3139
+        "ig_reels_avg_watch_time": 3096
       }
     }
   ]
