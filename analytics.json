@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T15:40:42.020288Z",
+  "updated": "2026-12-23T15:37:55.137563Z",
   "account": {
     "username": "technova.solutions",
     "followers": 6,
-    "media_count": 135
+    "media_count": 137
   },
   "media": [
     {
@@ -657,13 +657,13 @@
         "shares": 0
       },
       "reel": {
-        "views": 4,
-        "reach": 2,
+        "views": 5,
+        "reach": 3,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 3096
+        "ig_reels_avg_watch_time": 2302
       }
     }
   ]
