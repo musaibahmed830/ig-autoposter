@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T14:46:30.714968Z",
+  "updated": "2026-12-27T15:12:11.955256Z",
   "account": {
-    "username": "technova.solutions",
-    "followers": 6,
-    "media_count": 141
+    "username": "",
+    "followers": 0,
+    "media_count": 0
   },
   "media": [
     {
@@ -12,20 +12,10 @@
       "style": "hot_take",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 19,
-        "reach": 16,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1847
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -34,20 +24,10 @@
       "style": "how_to",
       "category": "Technology",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 13,
-        "reach": 10,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 4069
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -56,20 +36,10 @@
       "style": "stat_shock",
       "category": "Business",
       "post": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 116,
-        "reach": 101,
-        "likes": 2,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1210
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -78,20 +48,10 @@
       "style": "question_hook",
       "category": "Technology",
       "post": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 8,
-        "reach": 9,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1562
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -100,20 +60,10 @@
       "style": "mini_story",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 39,
-        "reach": 33,
-        "likes": 2,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1334
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -122,20 +72,10 @@
       "style": "how_to",
       "category": "Technology",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 10,
-        "reach": 9,
-        "likes": 1,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1116
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -144,20 +84,10 @@
       "style": "stat_shock",
       "category": "Technology",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 18,
-        "reach": 16,
-        "likes": 1,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 2174
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -166,20 +96,10 @@
       "style": "myth_bust",
       "category": "Technology",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 5,
-        "reach": 5,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1018
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -188,20 +108,10 @@
       "style": "question_hook",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -210,20 +120,10 @@
       "style": "mini_story",
       "category": "Technology",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 5,
-        "reach": 5,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 717
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -232,20 +132,10 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 4,
-        "reach": 4,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1062
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -254,20 +144,10 @@
       "style": "hot_take",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 17,
-        "reach": 15,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1266
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -276,20 +156,10 @@
       "style": "how_to",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 4,
-        "reach": 3,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 495
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -298,20 +168,10 @@
       "style": "question_hook",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 3,
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 5112
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -320,20 +180,10 @@
       "style": "myth_bust",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 4,
-        "reach": 3,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 719
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -342,20 +192,10 @@
       "style": "mini_story",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 1,
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 732
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -364,20 +204,10 @@
       "style": "how_to",
       "category": "",
       "post": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 65,
-        "reach": 57,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1079
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -386,20 +216,10 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -408,20 +228,10 @@
       "style": "quick_tips",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 8,
-        "reach": 5,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1431
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -430,20 +240,10 @@
       "style": "question_hook",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -452,20 +252,10 @@
       "style": "how_to",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 5,
-        "reach": 4,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1072
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -474,20 +264,10 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -496,20 +276,10 @@
       "style": "quick_tips",
       "category": "",
       "post": {
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 17,
-        "reach": 15,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 2498
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -518,20 +288,10 @@
       "style": "question_hook",
       "category": "",
       "post": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 46,
-        "reach": 44,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1275
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -540,20 +300,10 @@
       "style": "mini_story",
       "category": "",
       "post": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 1,
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 514
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -562,20 +312,10 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 74,
-        "reach": 70,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 876
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -584,20 +324,10 @@
       "style": "how_to",
       "category": "",
       "post": {
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 30,
-        "reach": 25,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 761
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -606,20 +336,10 @@
       "style": "question_hook",
       "category": "",
       "post": {
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 9,
-        "reach": 9,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1020
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -628,20 +348,10 @@
       "style": "myth_bust",
       "category": "",
       "post": {
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 7,
-        "reach": 6,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 1070
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     },
     {
@@ -650,20 +360,10 @@
       "style": "stat_shock",
       "category": "",
       "post": {
-        "reach": 3,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       },
       "reel": {
-        "views": 5,
-        "reach": 3,
-        "likes": 0,
-        "comments": 0,
-        "saved": 0,
-        "shares": 0,
-        "ig_reels_avg_watch_time": 2302
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
       }
     }
   ]
